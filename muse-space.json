@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "声音试听对比库",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "音色试听",
+    "AB对比",
+    "台词库"
+  ],
+  "summary": "同一句台词逐个试听音色，AB对比收藏评分",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

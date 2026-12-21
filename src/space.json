@@ -1,0 +1,8 @@
+{
+  "description": "多音色试听对比、自定义台词生成试听、收藏评分。",
+  "entry": "client/dist/index.html",
+  "name": "声音试听对比库",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "voice-compare"
+}
